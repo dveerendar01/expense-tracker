@@ -31,16 +31,16 @@ ___
 ## 📸 Project Screenshots
 
 ### Expense Dashboard
-<img src="./expense-tracker/screenshots/expense-dashboard.jpeg" width="800"/>
+<img src="./screenshots/expense-dashboard.jpeg" width="800"/>
 
 ### Add Expense
-<img src="./expense-tracker/screenshots/add-expense.jpeg" width="800"/>
+<img src="./screenshots/add-expense.jpeg" width="800"/>
 
 ### Expense History
-<img src="./expense.tracker/screenshots/expense-history.jpeg" width="800"/>
+<img src="./screenshots/expense-history.jpeg" width="800"/>
 
 ### Expense Chart
-<img src="./expense-tracker/screenshots/chart.jpeg" width="800"/>
+<img src="./screenshots/chart.jpeg" width="800"/>
 
 ---
 
