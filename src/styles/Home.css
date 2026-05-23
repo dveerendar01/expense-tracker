@@ -1,0 +1,85 @@
+body{
+background:#f4f7fc;
+font-family:Arial,sans-serif;
+}
+
+.navbar{
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.card{
+border:none !important;
+border-radius:18px !important;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+.summary-card{
+padding:25px;
+border-radius:18px;
+color:white;
+font-weight:bold;
+}
+
+.income-card{
+background:linear-gradient(
+135deg,
+#34d399,
+#059669
+);
+}
+
+.expense-card{
+background:linear-gradient(
+135deg,
+#f87171,
+#dc2626
+);
+}
+
+.balance-card{
+background:linear-gradient(
+135deg,
+#60a5fa,
+#2563eb
+);
+}
+
+.form-control{
+border-radius:12px !important;
+padding:12px !important;
+}
+
+.btn-dark{
+border-radius:10px;
+font-weight:bold;
+padding:10px 20px;
+}
+
+.expense-box{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+margin-top:30px;
+}
+
+.chart-box{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+margin-top:30px;
+}
+
+h2,h3,h4,h5{
+font-weight:bold;
+}
+
+footer{
+margin-top:50px;
+}
